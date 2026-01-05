@@ -33,7 +33,7 @@ format:
 
 Para llevar a cabo este trabajo he utilizado datos de las fuentes que puedes encontrar al final en el apartado de Webgrafía. Los paquetes que he utilizado así como también el código de los distintos gráficos que he hecho a lo largo del trabajo los puedes ver pulsando las respectivas pestañas del código que aparecen a lo largo del documento. Obviamente, todo el código está hecho con el lenguaje de programación R.
 
-He estructurado el trabajo de manera que podamos hacer un repaso de como ha evolucionado la desigualdad en los países occidentales. Cabe recalcar que el trabajo solo tiene en cuenta la región de Europa y Norteamérica y Oceanía. 
+He estructurado el trabajo de manera que podamos hacer un repaso de como ha evolucionado la desigualdad en los países occidentales para encontrar que factores podrían explicar la desigualdad. Cabe recalcar que el trabajo solo tiene en cuenta la región de Europa, Norteamérica y Oceanía. En principio el trabajo era para ambas regiones, pero a la vista de falta de datos, algunos gráficos contienen solo los países más importantes de dichas dos regiones.
 
 
 ## Introducción
@@ -1050,7 +1050,7 @@ tabla_final_con_notas <- tabla_datos %>%
     footnote = "Coeficiente representa el efecto nominal del precio del precio de la vivienda (en millones de unidades). Pequeña magnitud es debido a la escala de la variable.",
     locations = cells_body(
       columns = term, 
-      rows = term == "Precio vivienda (Nominal)"
+      rows = term == "Vivienda (Nominal)"
     )
   ) %>%
   
@@ -1085,11 +1085,11 @@ El primer modelo es poco robusto debido a la posible multicolinealidad. Podemos 
 
 Para corregirlo y que el modelo sea más robusto, he elegido solo las variables que ofrecen datos desde los años 80 para añadir más observaciones. A partir de este modelo obtenemos que la productividad afecta de manera significativa positivamente a la igualdad. Esto podría decirnos que podría haber una concentración del poder en manos de las rentas del capital. A simple vista esto podría alarmarnos porqué la revolución tecnológica de la inteligencia artificial podría magnificar aún más los efectos. Por otra parte, la variable del precio de la vivienda es también significativa negativa. Esto puede decirnos que un aumento del precio de la vivienda reduce la desigualdad ya que la mayor parte de la población (más de un 60% en España) posee dicho activo, por tanto, se ven beneficiados del aumento del precio y no solo unos pocos.
 
-## Conclusion
+## Conclusión
 
 La desigualdad no ha hecho más que crecer. El efecto es más notable en los países anglosajones que en Europa, cada vez más una parte pequeña de la población acapara más renta nacional. Según el análisis, podríamos inferir en qué la acumulación de capital ha hecho aumentar la riqueza a una parte pequeña de la población que la posee en detrimento de la parte de la población que depende de las rentas del trabajo. Este poder de mercado podría verse empeorado en un futuro si no se tiene en cuenta sus efectos adversos.
 
-## Webgrafia
+## Webgrafía
 
 - Our World in Data: [https://ourworldindata.org/](https://ourworldindata.org/) <br>
 - Banco Mundial: [https://www.bancomundial.org/ext/es/home](https://www.bancomundial.org/ext/es/home) <br>
